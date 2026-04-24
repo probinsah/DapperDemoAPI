@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "C6a1WxiqPwY=",
+  "success": true,
+  "projectFilePath": "/Users/probinkumarsah/Desktop/AirCraftApplication.API/AirCraftApplication.API.csproj",
+  "expectedPackageFiles": [
+    "/Users/probinkumarsah/.nuget/packages/dapper/2.1.72/dapper.2.1.72.nupkg.sha512",
+    "/Users/probinkumarsah/.nuget/packages/microsoft.aspnetcore.openapi/10.0.5/microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
+    "/Users/probinkumarsah/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512",
+    "/Users/probinkumarsah/.nuget/packages/npgsql/10.0.2/npgsql.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
